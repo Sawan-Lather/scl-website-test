@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Commercial Interior Contractor Surrey BC | Shivaji Construction Ltd.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07090c; --s1:#0d1017; --s2:#111720; --s3:#161e2a;
+  --border:#1a2235; --ink:#dde6f0; --mid:#6b7f96; --dim:#2e3d52;
+  --gold:#e8a020; --gold2:#f0b840; --cyan:#00c8f0;
+  --green:#00b87a; --red:#f04060; --orange:#f07030;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden;}
+
+/* Grid texture */
+body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(0,200,240,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(0,200,240,.025) 1px,transparent 1px);background-size:64px 64px;pointer-events:none;z-index:0;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,9,12,.94);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--border);padding:0 48px;height:70px;display:flex;align-items:center;justify-content:space-between;}
+.nav-logo{font-family:'Orbitron',monospace;font-weight:900;font-size:14px;letter-spacing:.14em;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:12px;}
+.nav-mark{width:36px;height:36px;background:linear-gradient(135deg,var(--gold),var(--orange));border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:900;color:#07090c;flex-shrink:0;}
+.nav-logo em{color:var(--gold);font-style:normal;}
+.nav-links{display:flex;align-items:center;gap:4px;}
+.nav-links a{color:var(--mid);text-decoration:none;font-size:13px;font-weight:500;padding:6px 14px;border-radius:4px;transition:all .2s;letter-spacing:.02em;}
+.nav-links a:hover{color:var(--ink);background:rgba(255,255,255,.04);}
+.nav-cta{background:transparent;border:1px solid var(--gold);color:var(--gold);font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;padding:9px 22px;border-radius:4px;cursor:pointer;letter-spacing:.05em;transition:all .25s;text-decoration:none;position:relative;overflow:hidden;}
+.nav-cta::before{content:'';position:absolute;inset:0;background:var(--gold);transform:translateX(-101%);transition:transform .25s;z-index:0;}
+.nav-cta:hover::before{transform:translateX(0);}
+.nav-cta:hover{color:#07090c;}
+.nav-cta span{position:relative;z-index:1;}
+
+/* HERO */
+.hero{min-height:100vh;padding:70px 48px 0;display:flex;align-items:center;position:relative;overflow:hidden;}
+.hero-glow{position:absolute;right:-5%;top:10%;width:50%;height:80%;background:radial-gradient(ellipse 70% 70% at 60% 40%,rgba(0,200,240,.055),transparent),radial-gradient(ellipse 40% 40% at 85% 15%,rgba(232,160,32,.07),transparent);pointer-events:none;}
+@keyframes scan{0%{top:-2px;}100%{top:100%}}
+.hero-scan{position:absolute;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(0,200,240,.25),transparent);animation:scan 10s linear infinite;pointer-events:none;top:-2px;}
+.hero-content{position:relative;z-index:2;max-width:660px;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px);}to{opacity:1;transform:translateY(0);}}
+.hero-content > *{animation:fadeUp .7s ease both;}
+.hero-eye{display:flex;align-items:center;gap:12px;margin-bottom:26px;animation-delay:.05s;}
+.hero-eye-line{width:28px;height:1px;background:var(--gold);}
+.hero-eye-text{font-family:'Orbitron',monospace;font-size:9px;font-weight:700;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;}
+h1{font-family:'Orbitron',monospace;font-size:clamp(30px,4.2vw,54px);font-weight:900;line-height:1.08;letter-spacing:-.01em;margin-bottom:22px;animation-delay:.1s;}
+h1 .g{color:transparent;background:linear-gradient(92deg,var(--gold),var(--orange));-webkit-background-clip:text;background-clip:text;}
+.hero-sub{font-size:17px;color:var(--mid);line-height:1.75;max-width:510px;margin-bottom:38px;animation-delay:.18s;}
+.hero-sub strong{color:var(--ink);}
+.hero-ctas{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:52px;animation-delay:.25s;}
+.btn-p{background:linear-gradient(135deg,var(--gold),var(--orange));color:#07090c;border:none;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;padding:15px 30px;border-radius:5px;cursor:pointer;letter-spacing:.04em;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:all .25s;box-shadow:0 0 22px rgba(232,160,32,.22);}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 0 40px rgba(232,160,32,.38);}
+.btn-s{background:transparent;color:var(--cyan);border:1px solid rgba(0,200,240,.3);font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;padding:14px 26px;border-radius:5px;cursor:pointer;letter-spacing:.03em;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:all .25s;}
+.btn-s:hover{border-color:var(--cyan);background:rgba(0,200,240,.06);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:36px;flex-wrap:wrap;padding-top:38px;border-top:1px solid var(--border);animation-delay:.32s;}
+.stat-num{font-family:'Orbitron',monospace;font-size:26px;font-weight:900;color:var(--gold);letter-spacing:-.02em;display:block;}
+.stat-label{font-size:10px;color:var(--mid);letter-spacing:.06em;text-transform:uppercase;font-weight:500;}
+
+/* Hero panel */
+.hero-panel-wrap{position:absolute;right:48px;top:50%;transform:translateY(-50%);width:320px;z-index:2;animation:fadeUp .9s .5s ease both;}
+@media(max-width:1080px){.hero-panel-wrap{display:none;}}
+.hero-panel{background:var(--s1);border:1px solid var(--border);border-radius:10px;overflow:hidden;}
+.hp-head{padding:12px 16px;background:var(--s2);border-bottom:1px solid var(--border);display:flex;align-items:center;gap:6px;}
+.hpd{width:8px;height:8px;border-radius:50%;}
+.hp-title{font-family:'Orbitron',monospace;font-size:8px;color:var(--dim);letter-spacing:.14em;margin-left:8px;}
+.hp-body{padding:16px;}
+.hp-cat{font-family:'Orbitron',monospace;font-size:8px;color:var(--gold);letter-spacing:.16em;font-weight:700;margin-bottom:10px;}
+.hp-row{display:flex;align-items:center;gap:9px;padding:7px 0;border-bottom:1px solid rgba(26,34,53,.6);font-size:11px;color:var(--mid);}
+.hp-row:last-child{border:none;}
+.hp-dot{width:5px;height:5px;border-radius:50%;flex-shrink:0;}
+.hp-row strong{color:var(--ink);font-weight:600;}
+
+/* TRUST BAR */
+.trust-bar{position:relative;z-index:1;background:var(--s1);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:18px 48px;display:flex;align-items:center;justify-content:center;gap:0;flex-wrap:wrap;}
+.trust-item{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--mid);padding:8px 32px;}
+.trust-icon{width:30px;height:30px;background:var(--s3);border:1px solid var(--border);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;}
+.trust-item strong{color:var(--ink);font-weight:600;display:block;font-size:13px;}
+.t-div{width:1px;height:28px;background:var(--border);}
+@media(max-width:768px){.t-div{display:none;}.trust-item{padding:8px 16px;}}
+
+/* SECTIONS */
+section{position:relative;z-index:1;}
+.si{max-width:1200px;margin:0 auto;padding:0 48px;}
+.ey{display:flex;align-items:center;gap:10px;margin-bottom:14px;}
+.ey-l{width:22px;height:1px;background:var(--gold);}
+.ey-t{font-family:'Orbitron',monospace;font-size:9px;font-weight:700;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;}
+h2.sh{font-family:'Orbitron',monospace;font-size:clamp(20px,2.8vw,34px);font-weight:900;line-height:1.15;margin-bottom:12px;color:var(--ink);}
+h2.sh span{color:transparent;background:linear-gradient(90deg,var(--gold),var(--orange));-webkit-background-clip:text;background-clip:text;}
+.ss{font-size:15px;color:var(--mid);max-width:520px;line-height:1.7;}
+
+/* SERVICES */
+.services-sec{padding:90px 0;}
+.svc-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:50px;gap:24px;flex-wrap:wrap;}
+.svc-tabs{display:flex;gap:3px;background:var(--s2);border:1px solid var(--border);border-radius:6px;padding:4px;}
+.stab{background:none;border:none;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;color:var(--mid);padding:8px 18px;border-radius:4px;cursor:pointer;transition:all .2s;letter-spacing:.04em;}
+.stab.on{background:var(--s3);color:var(--gold);}
+.stab:hover:not(.on){color:var(--ink);}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;}
+.sc{background:var(--s1);border:1px solid var(--border);border-radius:8px;padding:24px;transition:all .3s;cursor:pointer;text-decoration:none;display:block;position:relative;overflow:hidden;}
+.sc::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);transform:scaleX(0);transition:transform .4s;}
+.sc:hover::before{transform:scaleX(1);}
+.sc:hover{border-color:rgba(232,160,32,.28);transform:translateY(-4px);background:var(--s2);}
+.sc-ic{width:42px;height:42px;background:var(--s3);border:1px solid var(--border);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:19px;margin-bottom:14px;transition:all .3s;}
+.sc:hover .sc-ic{border-color:rgba(232,160,32,.35);background:rgba(232,160,32,.07);}
+.sc-csi{font-family:'Orbitron',monospace;font-size:8px;font-weight:700;letter-spacing:.14em;color:var(--dim);margin-bottom:5px;}
+.sc-t{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:7px;line-height:1.3;}
+.sc-d{font-size:12px;color:var(--mid);line-height:1.6;margin-bottom:12px;}
+.tags{display:flex;gap:5px;flex-wrap:wrap;}
+.tag{font-size:9px;font-weight:700;padding:2px 7px;border-radius:3px;letter-spacing:.05em;text-transform:uppercase;}
+.tg{background:rgba(232,160,32,.09);color:var(--gold);border:1px solid rgba(232,160,32,.18);}
+.tc{background:rgba(0,200,240,.07);color:var(--cyan);border:1px solid rgba(0,200,240,.18);}
+.tn{background:rgba(240,112,48,.08);color:var(--orange);border:1px solid rgba(240,112,48,.18);}
+.tk{background:rgba(0,184,122,.07);color:var(--green);border:1px solid rgba(0,184,122,.18);}
+.sc-arr{position:absolute;bottom:22px;right:22px;font-size:15px;color:var(--dim);transition:all .3s;}
+.sc:hover .sc-arr{color:var(--gold);transform:translate(3px,-3px);}
+.hide{display:none!important;}
+
+/* WHO WE SERVE */
+.serve-sec{padding:80px 0;background:linear-gradient(180deg,var(--bg),var(--s1) 50%,var(--bg));}
+.serve-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:10px;margin-top:44px;}
+.srv-c{background:var(--s1);border:1px solid var(--border);border-radius:8px;padding:22px 18px;text-align:center;transition:all .3s;}
+.srv-c:hover{border-color:rgba(0,200,240,.28);transform:translateY(-3px);}
+.srv-ic{font-size:26px;margin-bottom:10px;}
+.srv-t{font-size:13px;font-weight:700;color:var(--ink);margin-bottom:5px;}
+.srv-d{font-size:11px;color:var(--mid);line-height:1.55;}
+
+/* PROCESS */
+.proc-sec{padding:90px 0;}
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:52px;position:relative;}
+.proc-grid::before{content:'';position:absolute;top:27px;left:10%;right:10%;height:1px;background:var(--border);}
+@media(max-width:768px){.proc-grid{grid-template-columns:1fr 1fr;}.proc-grid::before{display:none;}}
+.ps{padding:0 20px;}
+.ps-n{width:54px;height:54px;background:var(--s2);border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Orbitron',monospace;font-size:13px;font-weight:900;color:var(--gold);margin-bottom:22px;position:relative;z-index:1;transition:all .3s;}
+.ps:hover .ps-n{border-color:var(--gold);box-shadow:0 0 18px rgba(232,160,32,.22);background:rgba(232,160,32,.08);}
+.ps-t{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:7px;line-height:1.3;}
+.ps-d{font-size:12px;color:var(--mid);line-height:1.6;}
+
+/* LEAD MAGNET */
+.mag-sec{padding:80px 0;background:var(--s1);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+.mag-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+@media(max-width:900px){.mag-inner{grid-template-columns:1fr;}}
+.mag-r{background:var(--s2);border:1px solid var(--border);border-radius:10px;padding:28px;}
+.mag-panel-title{font-family:'Orbitron',monospace;font-size:8px;color:var(--gold);letter-spacing:.16em;font-weight:700;margin-bottom:14px;}
+.mag-opts{display:flex;flex-direction:column;gap:8px;margin-bottom:18px;}
+.m-opt{display:flex;align-items:center;gap:10px;padding:11px 13px;background:var(--s3);border:1px solid var(--border);border-radius:6px;cursor:pointer;transition:all .2s;}
+.m-opt:hover,.m-opt.on{border-color:rgba(232,160,32,.38);background:rgba(232,160,32,.06);}
+.m-radio{width:15px;height:15px;border-radius:50%;border:2px solid var(--dim);flex-shrink:0;transition:all .2s;display:flex;align-items:center;justify-content:center;}
+.m-opt.on .m-radio,.m-opt:hover .m-radio{border-color:var(--gold);background:var(--gold);}
+.m-opt.on .m-radio::after,.m-opt:hover .m-radio::after{content:'';width:4px;height:4px;background:#07090c;border-radius:50%;}
+.m-opt-t{font-size:12px;font-weight:600;color:var(--ink);}
+.m-opt-d{font-size:10px;color:var(--mid);margin-top:1px;}
+.mag-form{display:flex;flex-direction:column;gap:9px;}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
+.fi{background:var(--bg);border:1px solid var(--border);border-radius:5px;padding:11px 13px;font-family:'DM Sans',sans-serif;font-size:13px;color:var(--ink);width:100%;outline:none;transition:border-color .2s;}
+.fi:focus{border-color:rgba(232,160,32,.45);}
+.fi::placeholder{color:var(--dim);}
+.f-submit{background:linear-gradient(135deg,var(--gold),var(--orange));border:none;border-radius:5px;padding:13px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;color:#07090c;cursor:pointer;transition:all .25s;letter-spacing:.03em;}
+.f-submit:hover{transform:translateY(-1px);box-shadow:0 6px 22px rgba(232,160,32,.3);}
+.f-note{font-size:9px;color:var(--dim);text-align:center;letter-spacing:.03em;}
+
+/* COVERAGE */
+.cov-sec{padding:80px 0;}
+.city-grid{display:flex;gap:8px;flex-wrap:wrap;margin-top:36px;}
+.city-chip{background:var(--s2);border:1px solid var(--border);border-radius:4px;padding:8px 16px;font-size:12px;font-weight:600;color:var(--mid);transition:all .2s;text-decoration:none;display:block;}
+.city-chip:hover{border-color:rgba(232,160,32,.38);color:var(--gold);}
+.city-chip.hq{border-color:rgba(232,160,32,.3);color:var(--gold);}
+
+/* QUOTE */
+.quote-sec{padding:90px 0;background:var(--s1);border-top:1px solid var(--border);}
+.quote-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;}
+@media(max-width:900px){.quote-inner{grid-template-columns:1fr;}}
+.q-reasons{display:flex;flex-direction:column;gap:12px;margin-top:28px;}
+.qr{display:flex;gap:14px;padding:14px;background:var(--s2);border:1px solid var(--border);border-radius:6px;}
+.qr-ic{font-size:18px;flex-shrink:0;margin-top:2px;}
+.qr-t{font-size:13px;font-weight:700;color:var(--ink);margin-bottom:3px;}
+.qr-d{font-size:11px;color:var(--mid);line-height:1.5;}
+.qf-wrap{background:var(--s2);border:1px solid var(--border);border-radius:10px;padding:28px;}
+.qf-hl{font-family:'Orbitron',monospace;font-size:15px;font-weight:700;color:var(--ink);margin-bottom:5px;}
+.qf-sub{font-size:12px;color:var(--mid);margin-bottom:20px;}
+label.ql{font-size:11px;color:var(--mid);margin-bottom:5px;display:block;font-weight:500;}
+.qi{background:var(--bg);border:1px solid var(--border);border-radius:5px;padding:10px 13px;font-family:'DM Sans',sans-serif;font-size:13px;color:var(--ink);width:100%;margin-bottom:10px;outline:none;transition:border-color .2s;}
+.qi:focus{border-color:rgba(232,160,32,.45);}
+.qi::placeholder{color:var(--dim);}
+select.qi{color:var(--mid);cursor:pointer;appearance:none;-webkit-appearance:none;}
+textarea.qi{resize:vertical;min-height:90px;}
+.q-submit{width:100%;background:linear-gradient(135deg,var(--gold),var(--orange));border:none;border-radius:5px;padding:14px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;color:#07090c;cursor:pointer;transition:all .25s;letter-spacing:.03em;}
+.q-submit:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(232,160,32,.3);}
+.q-priv{font-size:10px;color:var(--dim);text-align:center;margin-top:10px;}
+.q-priv a{color:var(--dim);text-decoration:underline;}
+
+/* FOOTER */
+footer{background:var(--s1);border-top:1px solid var(--border);padding:52px 48px 28px;}
+.ft-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px;margin-bottom:40px;}
+@media(max-width:900px){.ft-inner{grid-template-columns:1fr 1fr;gap:32px;}}
+@media(max-width:540px){.ft-inner{grid-template-columns:1fr;}}
+.ft-logo{font-family:'Orbitron',monospace;font-size:12px;font-weight:900;color:var(--ink);letter-spacing:.12em;margin-bottom:12px;}
+.ft-logo em{color:var(--gold);font-style:normal;}
+.ft-desc{font-size:11px;color:var(--mid);line-height:1.75;margin-bottom:14px;}
+.ft-badges{display:flex;gap:6px;flex-wrap:wrap;}
+.ft-badge{background:var(--s2);border:1px solid var(--border);border-radius:3px;padding:3px 9px;font-size:9px;font-weight:700;color:var(--mid);letter-spacing:.05em;}
+.ft-col-t{font-family:'Orbitron',monospace;font-size:8px;font-weight:700;letter-spacing:.16em;color:var(--gold);text-transform:uppercase;margin-bottom:14px;}
+.ft-links{display:flex;flex-direction:column;gap:7px;}
+.ft-links a{font-size:12px;color:var(--mid);text-decoration:none;transition:color .2s;}
+.ft-links a:hover{color:var(--ink);}
+.ft-ci{display:flex;gap:9px;align-items:flex-start;margin-bottom:9px;font-size:12px;color:var(--mid);}
+.ft-ci-ic{color:var(--gold);flex-shrink:0;margin-top:2px;}
+.ft-bottom{max-width:1200px;margin:0 auto;padding-top:22px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+.ft-copy{font-size:10px;color:var(--dim);}
+.ft-blinks{display:flex;gap:18px;}
+.ft-blinks a{font-size:10px;color:var(--dim);text-decoration:none;}
+.ft-blinks a:hover{color:var(--mid);}
+
+@media(max-width:768px){
+  nav{padding:0 20px;}
+  .nav-links{display:none;}
+  .hero{padding:80px 20px 40px;}
+  .si{padding:0 20px;}
+  .trust-bar{padding:14px 20px;}
+  footer{padding:40px 20px 24px;}
+  .proc-grid{grid-template-columns:1fr 1fr;}
+  .proc-grid::before{display:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nav-logo">
+    <div class="nav-mark">S</div>
+    SHIVAJI <em>CONSTRUCTION</em>
+  </a>
+  <div class="nav-links">
+    <a href="/commercial/">Commercial</a>
+    <a href="/residential/">Residential</a>
+    <a href="/projects/">Projects</a>
+    <a href="/about/">About</a>
+    <a href="/blog/">Resources</a>
+  </div>
+  <a href="#quote" class="nav-cta"><span>Get a Quote</span></a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-scan"></div>
+  <div class="hero-glow"></div>
+
+  <div class="hero-content">
+    <div class="hero-eye">
+      <div class="hero-eye-line"></div>
+      <div class="hero-eye-text">Based in Delta · Metro Vancouver BC</div>
+    </div>
+
+    <h1>
+      Commercial Interior<br>
+      <span class="g">Subcontractor</span><br>
+      Metro Vancouver
+    </h1>
+
+    <p class="hero-sub">
+      Full <strong>Division 09 self-perform.</strong> Steel framing, drywall, ACT ceilings,
+      commercial painting, firestop, shaft walls — one sub for your entire interior scope.
+      <strong>GC-ready. 48-hour bid turnaround.</strong>
+    </p>
+
+    <div class="hero-ctas">
+      <a href="#quote" class="btn-p">&#9654;&nbsp; Get a Quote</a>
+      <a href="/commercial/" class="btn-s">View All Services &nbsp;&#8594;</a>
+    </div>
+
+    <div class="hero-stats">
+      <div><span class="stat-num">15+</span><span class="stat-label">Years in BC</span></div>
+      <div><span class="stat-num">200+</span><span class="stat-label">Projects Done</span></div>
+      <div><span class="stat-num">9</span><span class="stat-label">Cities Served</span></div>
+      <div><span class="stat-num">48h</span><span class="stat-label">Bid Turnaround</span></div>
+    </div>
+  </div>
+
+  <!-- Right panel -->
+  <div class="hero-panel-wrap">
+    <div class="hero-panel">
+      <div class="hp-head">
+        <div class="hpd" style="background:#f04060"></div>
+        <div class="hpd" style="background:var(--gold);margin-left:4px"></div>
+        <div class="hpd" style="background:var(--green);margin-left:4px"></div>
+        <span class="hp-title">SCL · DIVISION 09 SCOPE</span>
+      </div>
+      <div class="hp-body">
+        <div class="hp-cat">Commercial Self-Perform</div>
+        <div class="hp-row"><div class="hp-dot" style="background:var(--gold)"></div><span><strong>LGSS Steel Framing</strong> — CSI 09 22 16</span></div>
+        <div class="hp-row"><div class="hp-dot" style="background:var(--cyan)"></div><span><strong>Shaft Wall Systems</strong> — UL-Rated</span></div>
+        <div class="hp-row"><div class="hp-dot" style="background:var(--gold)"></div><span><strong>Drywall &amp; Taping</strong> — Level 4 + 5</span></div>
+        <div class="hp-row"><div class="hp-dot" style="background:var(--cyan)"></div><span><strong>ACT Ceilings</strong> — Seismic Zone D</span></div>
+        <div class="hp-row"><div class="hp-dot" style="background:var(--orange)"></div><span><strong>Painting + Coatings</strong> — MPI Spec</span></div>
+        <div class="hp-row"><div class="hp-dot" style="background:var(--orange)"></div><span><strong>Parkade Coatings</strong> — Epoxy/Membrane</span></div>
+        <div class="hp-row"><div class="hp-dot" style="background:var(--green)"></div><span><strong>Firestop &amp; Caulking</strong> — ULC S115</span></div>
+        <div class="hp-row"><div class="hp-dot" style="background:var(--gold)"></div><span><strong>Soundproofing</strong> — STC-Rated</span></div>
+        <div class="hp-row" style="border:none"><div class="hp-dot" style="background:var(--cyan)"></div><span><strong>Retail Reno</strong> — Night Coordination</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item">
+    <div class="trust-icon">🏗</div>
+    <div><strong>HAVAN Member</strong><span style="font-size:11px;display:block">Home Builders Assoc. Vancouver</span></div>
+  </div>
+  <div class="t-div"></div>
+  <div class="trust-item">
+    <div class="trust-icon">🏆</div>
+    <div><strong>VRCA Member</strong><span style="font-size:11px;display:block">Vancouver Regional Construction</span></div>
+  </div>
+  <div class="t-div"></div>
+  <div class="trust-item">
+    <div class="trust-icon">⭐</div>
+    <div><strong>BBB Accredited</strong><span style="font-size:11px;display:block">Better Business Bureau</span></div>
+  </div>
+  <div class="t-div"></div>
+  <div class="trust-item">
+    <div class="trust-icon">📍</div>
+    <div><strong>Delta, BC — HQ</strong><span style="font-size:11px;display:block">210-8208 Swenson Way</span></div>
+  </div>
+  <div class="t-div"></div>
+  <div class="trust-item">
+    <div class="trust-icon">⚡</div>
+    <div><strong>48-Hour Bids</strong><span style="font-size:11px;display:block">Send drawings, get a number</span></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services-sec">
+  <div class="si">
+    <div class="svc-header">
+      <div>
+        <div class="ey"><div class="ey-l"></div><div class="ey-t">What We Do</div></div>
+        <h2 class="sh">Full Division 09 <span>Self-Perform</span></h2>
+        <p class="ss">One subcontractor for your entire interior scope — commercial and residential across Metro Vancouver.</p>
+      </div>
+      <div class="svc-tabs">
+        <button class="stab on" onclick="filter('all',this)">All</button>
+        <button class="stab" onclick="filter('com',this)">Commercial</button>
+        <button class="stab" onclick="filter('res',this)">Residential</button>
+      </div>
+    </div>
+
+    <div class="svc-grid" id="sg">
+      <a href="/commercial/steel-framing/" class="sc com">
+        <div class="sc-ic">🔩</div><div class="sc-csi">CSI 09 22 16</div>
+        <div class="sc-t">LGSS Steel Framing</div>
+        <div class="sc-d">Light gauge steel stud framing for commercial interiors. BCBC 2024 Zone D seismic compliant.</div>
+        <div class="tags"><span class="tag tg">Commercial</span><span class="tag tc">Seismic Zone D</span></div>
+        <div class="sc-arr">↗</div>
+      </a>
+      <a href="/commercial/shaft-wall/" class="sc com">
+        <div class="sc-ic">🏗</div><div class="sc-csi">CSI 09 21 16.23</div>
+        <div class="sc-t">Shaft Wall Systems</div>
+        <div class="sc-d">Gypsum shaft liner for elevator and mechanical shafts. 1-hr and 2-hr UL-rated fire assemblies.</div>
+        <div class="tags"><span class="tag tg">Commercial</span><span class="tag tk">UL-Rated</span></div>
+        <div class="sc-arr">↗</div>
+      </a>
+      <a href="/commercial/drywall-taping/" class="sc both">
+        <div class="sc-ic">🧱</div><div class="sc-csi">CSI 09 29 00</div>
+        <div class="sc-t">Drywall &amp; Taping</div>
+        <div class="sc-d">Level 4 and Level 5 finish. Commercial and residential. AWCI standards throughout.</div>
+        <div class="tags"><span class="tag tg">Commercial</span><span class="tag tn">Residential</span></div>
+        <div class="sc-arr">↗</div>
+      </a>
+      <a href="/commercial/act-ceilings/" class="sc com">
+        <div class="sc-ic">🔲</div><div class="sc-csi">CSI 09 51 23</div>
+        <div class="sc-t">ACT / T-Bar Ceilings</div>
+        <div class="sc-d">Acoustic ceiling systems with mandatory BCBC 2024 seismic bracing for Zone D. CISCA guidelines.</div>
+        <div class="tags"><span class="tag tg">Commercial</span><span class="tag tc">Seismic Zone D</span></div>
+        <div class="sc-arr">↗</div>
+      </a>
+      <a href="/commercial/painting/" class="sc both">
+        <div class="sc-ic">🎨</div><div class="sc-csi">CSI 09 90 00</div>
+        <div class="sc-t">Commercial Painting</div>
+        <div class="sc-d">Interior + exterior. Siding, doors, trims. MPI spec, low-VOC. Night shifts for occupied buildings.</div>
+        <div class="tags"><span class="tag tg">Commercial</span><span class="tag tn">Night Shifts</span></div>
+        <div class="sc-arr">↗</div>
+      </a>
+      <a href="/commercial/painting/architectural-coatings/" class="sc com">
+        <div class="sc-ic">🏛</div><div class="sc-csi">CSI 09 96 00</div>
+        <div class="sc-t">Architectural Coatings</div>
+        <div class="sc-d">Elastomeric waterproof coatings, line paint, traffic markings, anti-graffiti coatings.</div>
+        <div class="tags"><span class="tag tg">Commercial</span><span class="tag tc">Elastomeric</span></div>
+        <div class="sc-arr">↗</div>
+      </a>
+      <a href="/commercial/painting/parkade-coatings/" class="sc com">
+        <div class="sc-ic">🅿</div><div class="sc-csi">CSI 09 67 23</div>
+        <div class="sc-t">Parkade &amp; Concrete Coatings</div>
+        <div class="sc-d">Traffic membranes, epoxy floors, line marking and stall numbering. Strata and property manager focus.</div>
+        <div class="tags"><span class="tag tg">Strata</span><span class="tag tc">Property Mgr</span></div>
+        <div class="sc-arr">↗</div>
+      </a>
+      <a href="/commercial/soundproofing/" class="sc both">
+        <div class="sc-ic">🔇</div><div class="sc-csi">STC-Rated Assemblies</div>
+        <div class="sc-t">Soundproof Walls &amp; Ceilings</div>
+        <div class="sc-d">Resilient channels, acoustic insulation, double drywall. Offices, medical, studios, suites.</div>
+        <div class="tags"><span class="tag tg">Commercial</span><span class="tag tn">Residential</span></div>
+        <div class="sc-arr">↗</div>
+      </a>
+      <a href="/commercial/firestop-caulking/" class="sc com">
+        <div class="sc-ic">🔥</div><div class="sc-csi">ULC S115</div>
+        <div class="sc-t">Firestop &amp; Caulking</div>
+        <div class="sc-d">Putty pads, fire boxes, head-of-wall and perimeter caulking. Inspection-ready assemblies every time.</div>
+        <div class="tags"><span class="tag tk">ULC S115</span><span class="tag tg">BCBC 2024</span></div>
+        <div class="sc-arr">↗</div>
+      </a>
+      <a href="/commercial/retail-renovation/" class="sc com">
+        <div class="sc-ic">🏪</div><div class="sc-csi">Night Coordination</div>
+        <div class="sc-t">Retail Renovation</div>
+        <div class="sc-d">We work nights so your store doesn't miss a day of sales. Franchise + landlord specialists.</div>
+        <div class="tags"><span class="tag tn">Night Shifts</span><span class="tag tg">Retail</span></div>
+        <div class="sc-arr">↗</div>
+      </a>
+      <a href="/commercial/tenant-improvement/" class="sc com">
+        <div class="sc-ic">🏢</div><div class="sc-csi">Full Div 09</div>
+        <div class="sc-t">Tenant Improvement</div>
+        <div class="sc-d">Raw shell to occupied space. Complete Division 09 interior scope under one subcontractor.</div>
+        <div class="tags"><span class="tag tg">Commercial</span><span class="tag tc">GC-Ready</span></div>
+        <div class="sc-arr">↗</div>
+      </a>
+      <a href="/residential/demolition/" class="sc res">
+        <div class="sc-ic">🔨</div><div class="sc-csi">Full Demo Scope</div>
+        <div class="sc-t">Demolition &amp; Strip-Out</div>
+        <div class="sc-d">Interior and exterior. Drywall, flooring, ceilings, exterior siding, shingles. Non-abatement only.</div>
+        <div class="tags"><span class="tag tn">Residential</span><span class="tag tg">Exterior</span></div>
+        <div class="sc-arr">↗</div>
+      </a>
+    </div>
+
+    <div style="text-align:center;margin-top:36px">
+      <a href="/commercial/" class="btn-s">View All Commercial Services &nbsp;&#8594;</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHO WE SERVE -->
+<section class="serve-sec">
+  <div class="si">
+    <div class="ey"><div class="ey-l"></div><div class="ey-t">Who Hires SCL</div></div>
+    <h2 class="sh">Built for Every <span>Client Type</span></h2>
+    <p class="ss">Commercial or residential — we work directly with GCs, owners, managers, and business operators.</p>
+    <div class="serve-grid">
+      <div class="srv-c"><div class="srv-ic">🏗</div><div class="srv-t">General Contractors</div><div class="srv-d">CCDC 3 subcontract. 48-hr bid turnaround. RFI coordination. MEP sequencing.</div></div>
+      <div class="srv-c"><div class="srv-ic">🏢</div><div class="srv-t">Property Owners</div><div class="srv-d">Direct engagement. No GC layer needed for Division 09 interior scope.</div></div>
+      <div class="srv-c"><div class="srv-ic">📋</div><div class="srv-t">Property Managers</div><div class="srv-d">Tenant turnover, common area upgrades, works around building schedules.</div></div>
+      <div class="srv-c"><div class="srv-ic">📐</div><div class="srv-t">Project Managers</div><div class="srv-d">Milestone tracking, site meetings, progress reports, full coordination.</div></div>
+      <div class="srv-c"><div class="srv-ic">💼</div><div class="srv-t">Business Owners</div><div class="srv-d">Fitting out your own commercial space? Direct hire — no GC required for Div 09.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="proc-sec">
+  <div class="si">
+    <div style="text-align:center">
+      <div class="ey" style="justify-content:center"><div class="ey-l"></div><div class="ey-t">How It Works</div><div class="ey-l"></div></div>
+      <h2 class="sh" style="text-align:center">From First Call to <span>Final Coat</span></h2>
+    </div>
+    <div class="proc-grid">
+      <div class="ps"><div class="ps-n">01</div><div class="ps-t">Send Drawings or Describe Scope</div><div class="ps-d">Email drawings, photos, or a brief scope description. We respond within 24 hours.</div></div>
+      <div class="ps"><div class="ps-n">02</div><div class="ps-t">Site Visit + Scope Review</div><div class="ps-d">We visit the site, confirm scope, and flag any constraints before quoting.</div></div>
+      <div class="ps"><div class="ps-n">03</div><div class="ps-t">Detailed Quote in 48 Hours</div><div class="ps-d">Labour + material split. CSI format. Clear timeline. Explicit exclusions. No surprises.</div></div>
+      <div class="ps"><div class="ps-n">04</div><div class="ps-t">Delivered On Schedule</div><div class="ps-d">WCB-compliant crew. Progress updates. Inspection-ready work. Deficiency-free handover.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LEAD MAGNET -->
+<section class="mag-sec">
+  <div class="si">
+    <div class="mag-inner">
+      <div>
+        <div class="ey"><div class="ey-l"></div><div class="ey-t">Free Resources</div></div>
+        <h2 class="sh">Download Your Free <span>Project Guide</span></h2>
+        <p class="ss">Pick the guide that matches your project. Instant download — no spam, just the info you need to plan smarter.</p>
+        <div style="margin-top:20px;display:flex;flex-direction:column;gap:9px">
+          <div style="display:flex;gap:9px;font-size:12px;color:var(--mid)"><span style="color:var(--green)">✓</span>Used by homeowners, GCs, and property managers across Metro Vancouver</div>
+          <div style="display:flex;gap:9px;font-size:12px;color:var(--mid)"><span style="color:var(--green)">✓</span>Updated with current BC Building Code and Metro Vancouver pricing</div>
+          <div style="display:flex;gap:9px;font-size:12px;color:var(--mid)"><span style="color:var(--green)">✓</span>Delivered instantly — swap guides anytime, no re-subscribing</div>
+        </div>
+      </div>
+      <div class="mag-r">
+        <div class="mag-panel-title">Choose Your Guide</div>
+        <div class="mag-opts">
+          <div class="m-opt on" onclick="pickMag(this)">
+            <div class="m-radio"></div>
+            <div><div class="m-opt-t">🏠 Home Renovation Checklist</div><div class="m-opt-d">47 things to check before you renovate</div></div>
+          </div>
+          <div class="m-opt" onclick="pickMag(this)">
+            <div class="m-radio"></div>
+            <div><div class="m-opt-t">🍳 Kitchen Budget Planner</div><div class="m-opt-d">Plan your budget before you call anyone</div></div>
+          </div>
+          <div class="m-opt" onclick="pickMag(this)">
+            <div class="m-radio"></div>
+            <div><div class="m-opt-t">🏗 TI Cost Guide 2025</div><div class="m-opt-d">Division 09 cost per sq ft — Metro Vancouver</div></div>
+          </div>
+          <div class="m-opt" onclick="pickMag(this)">
+            <div class="m-radio"></div>
+            <div><div class="m-opt-t">🅿 Parkade Maintenance Guide</div><div class="m-opt-d">Coating lifespan, re-coat timing, strata guide</div></div>
+          </div>
+        </div>
+        <div class="mag-form">
+          <div class="f2">
+            <input class="fi" type="text" placeholder="First Name">
+            <input class="fi" type="text" placeholder="Last Name">
+          </div>
+          <input class="fi" type="email" placeholder="Email Address">
+          <button class="f-submit" onclick="return false">⬇&nbsp; Send Me the Guide</button>
+          <div class="f-note">No spam. Unsubscribe anytime. &nbsp;<a href="/privacy-policy/" style="color:var(--dim)">Privacy Policy</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COVERAGE -->
+<section class="cov-sec">
+  <div class="si">
+    <div class="ey"><div class="ey-l"></div><div class="ey-t">Service Area</div></div>
+    <h2 class="sh">Metro Vancouver <span>&amp; Surrounding Areas</span></h2>
+    <p class="ss">Based in Delta, BC — serving the full Metro Vancouver region. All projects reference our Delta HQ for trust and accountability.</p>
+    <div class="city-grid">
+      <a href="/delta/" class="city-chip hq">Delta — HQ</a>
+      <a href="/surrey/" class="city-chip">Surrey</a>
+      <a href="/vancouver/" class="city-chip">Vancouver</a>
+      <a href="/burnaby/" class="city-chip">Burnaby</a>
+      <a href="/richmond/" class="city-chip">Richmond</a>
+      <a href="/langley/" class="city-chip">Langley</a>
+      <a href="/white-rock/" class="city-chip">White Rock</a>
+      <a href="/coquitlam/" class="city-chip">Coquitlam</a>
+      <a href="/north-vancouver/" class="city-chip">North Vancouver</a>
+      <a href="/west-vancouver/" class="city-chip">West Vancouver</a>
+      <a href="/new-westminster/" class="city-chip">New Westminster</a>
+      <a href="/port-moody/" class="city-chip">Port Moody</a>
+      <a href="/maple-ridge/" class="city-chip">Maple Ridge</a>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote-sec" id="quote">
+  <div class="si">
+    <div class="quote-inner">
+      <div>
+        <div class="ey"><div class="ey-l"></div><div class="ey-t">Get a Quote</div></div>
+        <h2 class="sh">Let's Talk About <span>Your Project</span></h2>
+        <p class="ss">Commercial or residential — send us the basics and we'll respond within one business day.</p>
+        <div class="q-reasons">
+          <div class="qr"><div class="qr-ic">⚡</div><div><div class="qr-t">48-Hour Bid Turnaround</div><div class="qr-d">Send drawings or a description — we'll have a number for you fast.</div></div></div>
+          <div class="qr"><div class="qr-ic">📋</div><div><div class="qr-t">Detailed, Transparent Quotes</div><div class="qr-d">Labour + material split. CSI format. Clear exclusions. No surprises on invoice.</div></div></div>
+          <div class="qr"><div class="qr-ic">📍</div><div><div class="qr-t">Free Site Visit</div><div class="qr-d">For projects in Metro Vancouver — we'll visit, confirm scope, then quote.</div></div></div>
+          <div class="qr"><div class="qr-ic">📞</div><div><div class="qr-t">Prefer to Call?</div><div class="qr-d"><a href="tel:6042564166" style="color:var(--gold);text-decoration:none;font-weight:700">(604) 256-4166</a> — Mon–Fri, 7am–5pm</div></div></div>
+        </div>
+      </div>
+      <div class="qf-wrap">
+        <div class="qf-hl">Request a Quote</div>
+        <div class="qf-sub">We respond within 1 business day.</div>
+        <label class="ql">Full Name</label>
+        <input class="qi" type="text" placeholder="Your name">
+        <label class="ql">Email Address</label>
+        <input class="qi" type="email" placeholder="your@email.com">
+        <label class="ql">Phone Number</label>
+        <input class="qi" type="tel" placeholder="(604) 000-0000">
+        <label class="ql">Project Type</label>
+        <select class="qi">
+          <option value="" disabled selected>Select project type…</option>
+          <optgroup label="Commercial">
+            <option>Tenant Improvement</option>
+            <option>Steel Framing</option>
+            <option>Drywall &amp; Taping</option>
+            <option>ACT / T-Bar Ceilings</option>
+            <option>Commercial Painting</option>
+            <option>Architectural Coatings</option>
+            <option>Parkade Coatings</option>
+            <option>Shaft Wall System</option>
+            <option>Firestop &amp; Caulking</option>
+            <option>Soundproofing</option>
+            <option>Retail Renovation</option>
+            <option>Office Fit-Out</option>
+          </optgroup>
+          <optgroup label="Residential">
+            <option>Kitchen Renovation</option>
+            <option>Bathroom Renovation</option>
+            <option>Basement Renovation</option>
+            <option>Full Home Renovation</option>
+            <option>Demolition / Strip-Out</option>
+            <option>Residential Painting</option>
+            <option>Soundproofing</option>
+            <option>Other / Not Sure</option>
+          </optgroup>
+        </select>
+        <label class="ql">Project Location</label>
+        <input class="qi" type="text" placeholder="City or postal code">
+        <label class="ql">Tell Us About Your Project</label>
+        <textarea class="qi" placeholder="Scope, size, timeline, or any drawings you can share…"></textarea>
+        <button class="q-submit">Send Quote Request</button>
+        <div class="q-priv">Your information is private. &nbsp;<a href="/privacy-policy/">Privacy Policy</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-inner">
+    <div>
+      <div class="ft-logo">SHIVAJI <em>CONSTRUCTION</em> LTD.</div>
+      <div class="ft-desc">Commercial interior subcontractor and residential renovation contractor serving Metro Vancouver. Division 09 self-perform. Based in Delta, BC.</div>
+      <div class="ft-badges">
+        <span class="ft-badge">HAVAN</span>
+        <span class="ft-badge">VRCA</span>
+        <span class="ft-badge">BBB Accredited</span>
+      </div>
+    </div>
+    <div>
+      <div class="ft-col-t">Commercial</div>
+      <div class="ft-links">
+        <a href="/commercial/steel-framing/">Steel Framing</a>
+        <a href="/commercial/shaft-wall/">Shaft Wall Systems</a>
+        <a href="/commercial/drywall-taping/">Drywall &amp; Taping</a>
+        <a href="/commercial/act-ceilings/">ACT / T-Bar Ceilings</a>
+        <a href="/commercial/painting/">Commercial Painting</a>
+        <a href="/commercial/soundproofing/">Soundproofing</a>
+        <a href="/commercial/retail-renovation/">Retail Renovation</a>
+        <a href="/commercial/tenant-improvement/">Tenant Improvement</a>
+      </div>
+    </div>
+    <div>
+      <div class="ft-col-t">Residential</div>
+      <div class="ft-links">
+        <a href="/residential/drywall/">Drywall &amp; Taping</a>
+        <a href="/residential/painting/">Interior Painting</a>
+        <a href="/residential/demolition/">Demolition</a>
+        <a href="/residential/framing/">Interior Framing</a>
+        <a href="/residential/insulation/">Insulation</a>
+        <a href="/residential/soundproofing/">Soundproofing</a>
+        <a href="/residential/cabinets/">Cabinet Installation</a>
+        <a href="/residential/">All Services</a>
+      </div>
+    </div>
+    <div>
+      <div class="ft-col-t">Contact</div>
+      <div class="ft-ci"><span class="ft-ci-ic">📍</span><span>210-8208 Swenson Way<br>Delta, BC V4G 1J6</span></div>
+      <div class="ft-ci"><span class="ft-ci-ic">📞</span><a href="tel:6042564166" style="color:var(--mid);text-decoration:none">(604) 256-4166</a></div>
+      <div class="ft-ci"><span class="ft-ci-ic">✉</span><a href="mailto:info@shivajiconstruction.ca" style="color:var(--mid);text-decoration:none">info@shivajiconstruction.ca</a></div>
+      <div style="margin-top:16px">
+        <div class="ft-col-t">Resources</div>
+        <div class="ft-links">
+          <a href="/blog/">Blog &amp; Guides</a>
+          <a href="/download/renovation-checklist/">Free Reno Checklist</a>
+          <a href="/download/ti-cost-guide/">TI Cost Guide</a>
+          <a href="/projects/">Project Portfolio</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <div class="ft-copy">© 2025 Shivaji Construction Ltd. All rights reserved. Delta, BC.</div>
+    <div class="ft-blinks">
+      <a href="/privacy-policy/">Privacy Policy</a>
+      <a href="/contact/">Contact</a>
+      <a href="/sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Service filter
+function filter(type, btn) {
+  document.querySelectorAll('.stab').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  document.querySelectorAll('#sg .sc').forEach(card => {
+    if (type === 'all') { card.classList.remove('hide'); return; }
+    card.classList.toggle('hide', !card.classList.contains(type));
+  });
+}
+
+// Lead magnet selector
+function pickMag(el) {
+  document.querySelectorAll('.m-opt').forEach(o => o.classList.remove('on'));
+  el.classList.add('on');
+}
+
+// Stat counter animation
+function animateCounters() {
+  document.querySelectorAll('.stat-num').forEach(el => {
+    const target = el.textContent;
+    const num = parseInt(target);
+    if (isNaN(num)) return;
+    const suffix = target.replace(String(num), '');
+    let current = 0;
+    const step = Math.ceil(num / 40);
+    const timer = setInterval(() => {
+      current = Math.min(current + step, num);
+      el.textContent = current + suffix;
+      if (current >= num) clearInterval(timer);
+    }, 30);
+  });
+}
+
+// Run counter when hero is visible
+const heroObs = new IntersectionObserver(entries => {
+  if (entries[0].isIntersecting) { animateCounters(); heroObs.disconnect(); }
+}, { threshold: 0.3 });
+const statsEl = document.querySelector('.hero-stats');
+if (statsEl) heroObs.observe(statsEl);
+
+// Nav active state on scroll
+window.addEventListener('scroll', () => {
+  const nav = document.querySelector('nav');
+  nav.style.borderBottomColor = window.scrollY > 50 ? 'rgba(232,160,32,0.15)' : 'var(--border)';
+});
+</script>
+</body>
+</html>
